@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "alwarqa-company-website",
+    "source": ".",
+    "frameworksBackend": {
+      "region": "us-central1"
+    }
+  }
+}
+
+
